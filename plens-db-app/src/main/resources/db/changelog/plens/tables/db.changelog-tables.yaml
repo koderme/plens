@@ -1,0 +1,385 @@
+databaseChangeLog:
+  - changeSet:
+      id: plens-001-T-app_user
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 001_T_app_user.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-002-T-refresh_token
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 002_T_refresh_token.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-003-T-one_time_token
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 003_T_one_time_token.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-004-T-consent_record
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 004_T_consent_record.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-005-T-investor_profile
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 005_T_investor_profile.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-006-T-advisor_profile
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 006_T_advisor_profile.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-007-T-advisor_client_link
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 007_T_advisor_client_link.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-008-T-theme
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 008_T_theme.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-009-T-instrument
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 009_T_instrument.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-010-T-instrument_alias
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 010_T_instrument_alias.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-011-T-instrument_theme
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 011_T_instrument_theme.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-012-T-fund_holding
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 012_T_fund_holding.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-013-T-market_index
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 013_T_market_index.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-014-T-index_value
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 014_T_index_value.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-015-T-index_constituent
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 015_T_index_constituent.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-016-T-price_history
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 016_T_price_history.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-017-T-latest_price
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 017_T_latest_price.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-018-T-latest_index_value
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 018_T_latest_index_value.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-019-T-corporate_action
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 019_T_corporate_action.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-020-T-market_holiday
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 020_T_market_holiday.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-021-T-price_sync_run
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 021_T_price_sync_run.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-022-T-portfolio
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 022_T_portfolio.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-023-T-holding
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 023_T_holding.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-024-T-fixed_income_detail
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 024_T_fixed_income_detail.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-025-T-txn
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 025_T_txn.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-026-T-tax_lot
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 026_T_tax_lot.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-027-T-realised_gain
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 027_T_realised_gain.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-028-T-portfolio_value_daily
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 028_T_portfolio_value_daily.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-029-T-column_mapping_template
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 029_T_column_mapping_template.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-030-T-upload
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 030_T_upload.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-031-T-parsed_row
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 031_T_parsed_row.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-032-T-projection_setting
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 032_T_projection_setting.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-033-T-goal
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 033_T_goal.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-034-T-tax_rule_set
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 034_T_tax_rule_set.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-035-T-deep_lens_run
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 035_T_deep_lens_run.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-036-T-insight
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 036_T_insight.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-037-T-insight_holding
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 037_T_insight_holding.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-038-T-suggestion
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 038_T_suggestion.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-039-T-advisor_note
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 039_T_advisor_note.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-040-T-portfolio_alert
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 040_T_portfolio_alert.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-041-T-activity_log
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 041_T_activity_log.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-042-T-notification
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 042_T_notification.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-043-T-notification_preference
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 043_T_notification_preference.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-044-T-message_delivery
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 044_T_message_delivery.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-045-T-job
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 045_T_job.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-046-T-shedlock
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 046_T_shedlock.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-047-T-app_setting
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 047_T_app_setting.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+  - changeSet:
+      id: plens-048-T-account_request
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 048_T_account_request.sql
+            relativeToChangelogFile: true
+            splitStatements: true

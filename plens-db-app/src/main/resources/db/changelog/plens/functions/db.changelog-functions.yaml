@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: schema-1-001-F-set_updated_at
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 001_F_set_updated_at.sql
+            relativeToChangelogFile: true
+            splitStatements: false
+  - changeSet:
+      id: schema-1-002-F-forbid_audit_change
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 002_F_forbid_audit_change.sql
+            relativeToChangelogFile: true
+            splitStatements: false
+  - changeSet:
+      id: schema-1-003-F-guard_suggestion_update
+      author: portfolio-lens
+      changes:
+        - sqlFile:
+            path: 003_F_guard_suggestion_update.sql
+            relativeToChangelogFile: true
+            splitStatements: false

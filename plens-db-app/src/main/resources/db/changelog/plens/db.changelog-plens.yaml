@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - include:
+      file: functions/db.changelog-functions.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: tables/db.changelog-tables.yaml
+      relativeToChangelogFile: true
+  - changeSet:
+      id: db-level-005_S_grant_access
+      author: plens
+      changes:
+        - sqlFile:
+            path: db-level/005_S_grant_access.sql
+            relativeToChangelogFile: true
+            splitStatements: true
